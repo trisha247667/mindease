@@ -120,3 +120,6 @@ Risks of the cute direction (to monitor, not assume away):
   - The speech bubble lists Talk / Reflect / **Heal** / Grow. "Heal" implies a treatment claim and is excluded; the prototype does not use the bubble. Suggested replacements: "Calm" or "Understand".
   - The artwork's tagline "You're not alone" is **not used**. For an AI it can imply constant presence or companionship we cannot promise. Working tagline remains "Say it your way."
 - Mascot rules still apply: it is a symbol, no claims of feelings, no guilt or attachment messaging, never present on the Safety Support screen.
+
+### Update: full illustration on the welcome screen (developer's decision)
+The developer asked for the complete mascot illustration, so the welcome screen now shows it including the speech bubble (Talk / Reflect / Heal / Grow). The word "Heal" remains a flagged item: it may be read as a treatment claim. Decision recorded as the developer's; revisit before any public release, and replace with "Calm" or "Understand" if the claim question is raised by a reviewer. Other screens keep the character-only crop for readability at small sizes.
