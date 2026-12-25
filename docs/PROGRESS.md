@@ -10,7 +10,8 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 | 2026-12-25 | Task 4: competitor research | DRAFT, THIN EVIDENCE | docs/02-competitor-analysis.md. Network blocked direct fetches; Kindred/Allie unverified |
 | 2026-12-25 | Task 5: PRD and MVP | DRAFT | docs/03-prd.md. 18 MVP features with acceptance criteria |
 | 2026-12-25 | Task 6: information architecture and journeys | DRAFT | docs/04-information-architecture.md |
-| — | Task 7: visual identity and design system | NEXT | |
+| 2026-12-25 | Task 7: visual identity and design system | DRAFT | docs/05-design-system.md; contrast ratios computed by script; light sage fails text contrast so dark sage used |
+| — | Task 8: screen designs / clickable prototype | NEXT | |
 
 ## Decisions made
 - User #1: the developer (hypothesis-persona, to be validated with others)
