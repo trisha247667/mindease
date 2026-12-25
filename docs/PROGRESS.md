@@ -13,7 +13,8 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 | 2026-12-25 | Task 7: visual identity and design system | DRAFT | docs/05-design-system.md; contrast ratios computed by script; light sage fails text contrast so dark sage used |
 | 2026-12-25 | Task 8: clickable prototype | DRAFT | prototype/index.html; browser-tested flows pass in headless Chromium (desktop+mobile); two layout bugs found by screenshot and fixed; accessibility not yet tested with assistive tech |
 | 2026-12-25 | Task 8 revision: prototype v4 (richer UI, final mascot, icon set) | DRAFT | 3 test scripts pass in headless Chromium; no console errors; accessibility not tested with assistive tech |
-| — | Task 9: architecture and database design | NEXT | |
+| 2026-12-25 | Task 9: architecture and database design | DRAFT | docs/06-system-architecture.md, docs/07-database-schema.md; nothing built; Postgres-in-cloud-session not yet verified |
+| — | Task 10: implementation roadmap | NEXT | |
 
 ## Decisions made
 - User #1: the developer (hypothesis-persona, to be validated with others)
@@ -29,6 +30,9 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 
 ## Constraints
 - Dev machine: 2017 MacBook Air, 8 GB RAM (confirmed by user), no GPU, macOS 12.7.6. No local LLM; hosted LLM behind a provider abstraction; build and test in the cloud session, repo on GitHub (trisha247667/mindease).
+
+## New decisions awaiting approval (Task 9)
+D4a cookie sessions · D4b reset-email method · D8 app-level encryption · D11 history-off storage · D12 no emotion-score storage · D13 safety-event retention · D14 deletion grace period
 
 ## Open decisions
 D3 LLM provider · D5 hosting · D7 ethics route · D8 message encryption · D9 retention default
