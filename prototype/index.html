@@ -91,8 +91,7 @@ main{padding:2rem clamp(1rem,4vw,3rem);max-width:860px;width:100%;margin:0 auto}
  --serif:"Nunito","Quicksand",ui-rounded,"SF Pro Rounded",system-ui,sans-serif;--sans:"Nunito","Quicksand",ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
 body{background:var(--bg);position:relative}
 body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;pointer-events:none}
-body::before{width:420px;height:420px;background:var(--peach);opacity:.55;top:-140px;right:-120px}
-body::after{width:360px;height:360px;background:var(--lav);opacity:.6;bottom:-140px;left:-100px}
+body::before,body::after{display:none}
 h1,h2,h3{font-weight:800;letter-spacing:-.01em}
 .btn{min-height:48px;padding:0 1.5rem;font-weight:700;box-shadow:0 4px 0 #35574a;transition:transform .12s}
 .btn:active{transform:translateY(2px);box-shadow:0 2px 0 #35574a}
@@ -172,7 +171,7 @@ const aiNote=`<p class="ai-note"><span aria-hidden="true">ⓘ</span><span>You ar
 
 const V={
 welcome:()=>`<div class="center"><div class="narrow stack">
-  <img class="mascot-img" src="assets/mascot-full.webp" alt="" style="width:min(380px,90vw)">
+  <img class="mascot-img" src="assets/mascot-full.webp" alt="" style="width:min(270px,75vw)">
   <div class="brand" style="padding:0;justify-content:center;font-size:2rem">${WM}</div>
   <h1>Say it your way.</h1>
   <p class="muted" style="font-size:1.125rem">A private space to say difficult things. You choose how it responds: just listening, helping you understand, or exploring options.</p>
