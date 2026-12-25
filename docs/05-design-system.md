@@ -111,3 +111,12 @@ Computed contrast (script, WCAG formula): ink on bg 11.77; ink-2 on bg 5.51; whi
 Risks of the cute direction (to monitor, not assume away):
 - A character can encourage attachment. Guard: no first-person claims of feelings or personal history, no "I missed you", no guilt messaging, no streaks.
 - Cute styling can feel dismissive during serious disclosures. Guard: the Safety Support screen uses calm, plain styling without the mascot or playful motion (to be implemented and reviewed).
+
+## Addendum v3 (2026-12-25): supplied mascot and purple brand
+- The developer supplied a mascot illustration (a cloud-headed sprout character with headphones holding a glowing heart, with a worry-cloud and a speech bubble). Assets in `prototype/assets/`: `mascot.webp` (character), `mascot-head.webp` (small avatar crop).
+- **Provenance and licence:** the file's origin has not been confirmed in the project record. The developer must confirm they created it or hold the rights (and, if made with an image-generation tool, that its terms allow this use) before any public use. Until then, treat it as a placeholder.
+- **Palette shift:** primary is now brand purple `#6A4DB8` (white on it 6.24; on cream 5.92). Wordmark: "Mind" `#392162`, "Ease" `#7A55C9` (about 5.0 on cream). The earlier sage becomes a secondary accent (the sprout leaf).
+- **Content decisions from the artwork:**
+  - The speech bubble lists Talk / Reflect / **Heal** / Grow. "Heal" implies a treatment claim and is excluded; the prototype does not use the bubble. Suggested replacements: "Calm" or "Understand".
+  - The artwork's tagline "You're not alone" is **not used**. For an AI it can imply constant presence or companionship we cannot promise. Working tagline remains "Say it your way."
+- Mascot rules still apply: it is a symbol, no claims of feelings, no guilt or attachment messaging, never present on the Safety Support screen.

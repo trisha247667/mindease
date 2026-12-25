@@ -128,6 +128,20 @@ nav.rail a[aria-current=page]{background:var(--lav);color:var(--lavink)}
 .center .narrow .ai-note{text-align:left}
 .tabbar{border-top:0;box-shadow:0 -4px 16px rgba(120,90,70,.08);border-radius:22px 22px 0 0}
 @media (max-width:760px){.msg.user{max-width:88%}}
+
+/* ===== v3: brand purple from the supplied mascot art. Contrast (script): white on #6A4DB8 6.24; #6A4DB8 on cream 5.92; wordmark Mind #392162 on cream ~12; Ease #7A55C9 on cream ~5.0 ===== */
+:root{--primary:#6A4DB8;--primary-deep:#4F3790;--primary-soft:#D9CCF5}
+.btn{background:var(--primary);border-color:var(--primary);box-shadow:0 4px 0 var(--primary-deep)}
+.btn:active{box-shadow:0 2px 0 var(--primary-deep)}
+.btn.secondary{background:#fff;color:var(--primary);box-shadow:0 4px 0 var(--primary-soft)}
+.btn.quiet{color:var(--primary);background:transparent}
+a{color:var(--primary)}
+.choice[aria-pressed=true]{border-color:var(--primary);background:var(--lav)}
+.steps i.on{background:var(--primary)}
+.mascot-img{mix-blend-mode:multiply;display:block;margin:0 auto .5rem;height:auto;animation:bob 4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.mascot-img{animation:none}}
+.wordmark{font-weight:800;letter-spacing:-.02em;color:#392162}.wordmark b{color:#7A55C9}
+.msg.ai .who::before{width:22px;height:22px;border-radius:50%;background:url("assets/mascot-head.webp") center/cover no-repeat;border:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -142,18 +156,13 @@ const MODES={Listen:'Just listens; no advice',Reflect:'Helps you understand what
 const NAV=[['home','🏡 Home'],['chat','💬 Talk'],['tools','🌿 Tools'],['support','🤝 Support'],['memory','📓 Memory'],['privacy','🔒 Privacy'],['settings','⚙️ Settings']];
 const TAB=[['home','🏡 Home'],['chat','💬 Talk'],['tools','🌿 Tools'],['support','🤝 Support'],['you','🙂 You']];
 
-const mascot=(w=120,cls='mascot')=>`<svg class="${cls}" width="${w}" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
- <path d="M60 24 C60 14 58 10 54 6" stroke="#6FA283" stroke-width="3.5" fill="none" stroke-linecap="round"/>
- <path d="M54 8 C44 4 38 10 40 17 C48 18 53 14 54 8Z" fill="#8FC3A0"/><path d="M56 9 C64 2 73 6 72 14 C65 15 58 14 56 9Z" fill="#A8D5B5"/>
- <circle cx="35" cy="62" r="22" fill="#D9CCF5"/><circle cx="60" cy="48" r="28" fill="#D9CCF5"/><circle cx="87" cy="60" r="24" fill="#D9CCF5"/><ellipse cx="60" cy="70" rx="44" ry="20" fill="#D9CCF5"/>
- <ellipse cx="47" cy="58" rx="4" ry="5" fill="#3A3140"/><ellipse cx="73" cy="58" rx="4" ry="5" fill="#3A3140"/>
- <circle cx="39" cy="68" r="6" fill="#FFB9A3" opacity=".85"/><circle cx="81" cy="68" r="6" fill="#FFB9A3" opacity=".85"/>
- <path d="M54 68 Q60 75 66 68" stroke="#3A3140" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`;
+const mascot=(w=120,cls='mascot-img')=>`<img class="${cls}" src="assets/mascot.webp" width="${w}" alt="" decoration="true" style="width:${w}px">`;
+const WM='<span class="wordmark">Mind<b>Ease</b></span>';
 const MODE_EMOJI={Listen:'👂',Reflect:'🪞',Explore:'🧭',Grounding:'🌿',Casual:'💬'};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 function shell(route,html){
-  return `<div class="shell"><nav class="rail" aria-label="Main"><div class="brand">${mascot(34,"")}MindEase</div>
+  return `<div class="shell"><nav class="rail" aria-label="Main"><div class="brand"><img src="assets/mascot-head.webp" width="34" height="34" alt="" style="border-radius:50%">${WM}</div>
   ${NAV.map(([r,l])=>`<a href="#/${r}" ${route===r?'aria-current="page"':''}>${l}</a>`).join('')}
   <div class="grow"></div><a href="#/support" class="small muted">Need support now?</a></nav>
   <main>${html}</main></div>
@@ -163,8 +172,8 @@ const aiNote=`<p class="ai-note"><span aria-hidden="true">ⓘ</span><span>You ar
 
 const V={
 welcome:()=>`<div class="center"><div class="narrow stack">
-  ${mascot(150)}
-  <div class="brand" style="padding:0;justify-content:center">MindEase</div>
+  ${mascot(250)}
+  <div class="brand" style="padding:0;justify-content:center;font-size:2rem">${WM}</div>
   <h1>Say it your way.</h1>
   <p class="muted" style="font-size:1.125rem">A private space to say difficult things. You choose how it responds: just listening, helping you understand, or exploring options.</p>
   <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center"><a class="btn" href="#/register">Get started</a><a class="btn secondary" href="#/login">Log in</a></div>
