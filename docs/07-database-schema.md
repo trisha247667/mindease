@@ -1,4 +1,4 @@
-# MindEase — Database Design (Task 9b) — DRAFT v0.1
+# MindEase — Database Design — DRAFT v0.1
 
 PostgreSQL via SQLAlchemy; migrations with Alembic. Design only: no tables exist yet. `🔒` = encrypted at application level (D8, pending approval).
 

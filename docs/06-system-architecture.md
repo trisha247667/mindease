@@ -1,4 +1,4 @@
-# MindEase — System Architecture (Task 9a) — DRAFT v0.1
+# MindEase — System Architecture — DRAFT v0.1
 
 Nothing here is built or tested yet. Items marked **[Decision]** need your approval. Items marked **[To verify]** are assumptions I haven't checked in this environment.
 

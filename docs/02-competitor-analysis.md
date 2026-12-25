@@ -1,4 +1,4 @@
-# MindEase — Competitor Analysis (Task 4) — DRAFT v0.1
+# MindEase — Competitor Analysis — DRAFT v0.1
 
 Evidence levels: **[V]** verified from a primary source I could read · **[S]** from a search-result summary of a source (verify before citing) · **[U]** your first-hand experience · **[H]** hypothesis.
 Limit: the session's network blocked direct page fetches (kindred.help, allie.in, wysa.com, replika.com, apps.apple.com). Everything below comes from search summaries or your notes. No policy text was read directly. Re-check anything marked [S] against the primary page before using it in the portfolio or report.

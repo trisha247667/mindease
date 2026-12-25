@@ -1,4 +1,4 @@
-# MindEase — Implementation Roadmap (Task 10) — DRAFT v0.1
+# MindEase — Implementation Roadmap — DRAFT v0.1
 
 Assumptions: solo developer with Claude writing and explaining code, free tools, hosted LLM, private prototype only. **No time estimates are given**; progress is tracked by milestone, not by calendar. A milestone is "done" only when its check passes and the result is recorded in `docs/PROGRESS.md`.
 
@@ -86,4 +86,4 @@ After M3: explain how password hashing and sessions work. After M10: explain pre
 Dataset building (M9, M11) is the most underestimated part. Clinical-review and ethics gates may stall anything involving other people. Environment limits (network allow-list, session expiry) may cost time. Learning time is real: some sessions will go mostly on understanding, not on new features.
 
 ## Needs from you before M0
-Approve or change the Task 9 decisions (G2). Everything else can start without you.
+Approve or change the architecture and database decisions (G2). Everything else can start without you.

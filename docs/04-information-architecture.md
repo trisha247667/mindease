@@ -1,4 +1,4 @@
-# MindEase — Information Architecture & User Journeys (Task 6) — DRAFT v0.1
+# MindEase — Information Architecture & User Journeys — DRAFT v0.1
 
 Journeys are hypotheses based on the developer-persona. They are not validated user research. "MVP" flags follow docs/03-prd.md.
 
@@ -87,4 +87,4 @@ Send fails → message shows "not sent" with Retry and Edit → nothing is lost 
 Anonymous trial before sign-up (privacy trade-off) · whether "Reflection" and "Think it through" merge · exact copy for onboarding (needs your voice).
 
 ## Next
-Task 7: visual identity and design system (palette, type, tokens, components).
+Next: visual identity and design system (palette, type, tokens, components).

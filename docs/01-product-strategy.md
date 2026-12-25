@@ -1,10 +1,10 @@
-# MindEase — Product Understanding, Risks & Differentiation (Tasks 1–3)
+# MindEase — Product Understanding, Risks & Differentiation (Part 1)
 
 Status: DRAFT v0.1 for your review. Nothing here is verified by users, clinicians, or competitor research yet. Items are tagged **[Fact]**, **[Hypothesis]**, or **[Decision needed]**.
 
 ---
 
-## Task 1 — Product understanding (my words)
+## Product understanding (my words)
 
 **What MindEase is.** A privacy-first AI *listening and self-reflection* tool for adults 18–24 in India. Its job is to help someone feel heard first, understand their experience second, and find human help when appropriate.
 
@@ -25,7 +25,7 @@ Status: DRAFT v0.1 for your review. Nothing here is verified by users, clinician
 
 ---
 
-## Task 2 — Risks, assumptions, unresolved decisions
+## Risks, assumptions, unresolved decisions
 
 ### A. Top risks (ranked)
 
@@ -48,7 +48,7 @@ Status: DRAFT v0.1 for your review. Nothing here is verified by users, clinician
 - **[Hypothesis]** 18–24-year-olds in India want a "listening-first" AI more than a solutions-first one.
 - **[Hypothesis]** Users will trust a product that exposes its data flows more than one that merely promises privacy.
 - **[Hypothesis]** Users will actually use explicit mode switching rather than ignore it (so inference from text still has to work).
-- **[Hypothesis]** A small custom intent/emotion classifier adds value over just prompting an LLM. This must be *shown* by the strategy-selector ablation (see Task 3). If it does not, report that honestly; it is still a valid result.
+- **[Hypothesis]** A small custom intent/emotion classifier adds value over just prompting an LLM. This must be *shown* by the strategy-selector ablation (see the differentiation section below). If it does not, report that honestly; it is still a valid result.
 - **[Assumption]** 18+ self-declaration is acceptable for the prototype. Age assurance for launch is a separate decision.
 
 ### C. Unresolved decisions (I won't decide these silently)
@@ -57,7 +57,7 @@ Status: DRAFT v0.1 for your review. Nothing here is verified by users, clinician
 |----|----------|-------------------|-------|
 | D1 | Language scope for MVP | English first; Hinglish in the eval set from day one; Hindi later | Your call |
 | D2 | MVP includes voice? | No. Text MVP; voice in Phase 9 | Your call |
-| D3 | LLM provider | Research 3 candidates against your privacy checklist (Task 4+) and decide together | Research, then approval |
+| D3 | LLM provider | Research 3 candidates against your privacy checklist (competitor and provider research) and decide together | Research, then approval |
 | D4 | Auth approach | Email + password (argon2) first; no social login at MVP to minimise third-party data sharing | Approval |
 | D5 | Hosting | Defer to Phase 11; design for Docker + managed Postgres | Later |
 | D6 | Clinical reviewer | Ask your university counselling cell / psychology department | **You, soon** |
@@ -68,9 +68,9 @@ Status: DRAFT v0.1 for your review. Nothing here is verified by users, clinician
 
 ---
 
-## Task 3 — Differentiation strategy
+## Differentiation strategy
 
-I haven't researched competitors yet (that is Task 4), so the claims below are about *the gap I'm betting on*, not about what any named product does.
+I haven't researched competitors yet (that is a separate step), so the claims below are about *the gap I'm betting on*, not about what any named product does.
 
 ### Positioning (draft)
 > **MindEase listens the way you ask it to.**
@@ -112,7 +112,7 @@ Report unwanted-advice rate, preference adherence, repetition and generic-reassu
    No engagement metrics (streaks, time-in-app).
 4. **What would make you stop or pause?** Suggest explicit stop-conditions, e.g. safety recall below an agreed threshold, or no clinical reviewer.
 
-### Proposed MVP boundary (for approval in Task 5)
+### Proposed MVP boundary (for approval in the PRD)
 **In:** landing, auth, short onboarding, home, text chat with streaming, 5 modes, preference commands, intent classifier (TF-IDF + LR baseline), emotion signals (multi-label, with abstention), strategy selector, memory consent and management, privacy dashboard with export/delete, static safety screen + safety support screen (content marked pending review), feedback, basic grounding tools (breathing, 5-4-3-2-1), evaluation harness.
 **Out (later phases):** voice, human-support directory with real listings (needs verification process), transformer experiments (Phase 5 stretch), push notifications, social login.
 
@@ -120,8 +120,8 @@ Report unwanted-advice rate, preference adherence, repetition and generic-reassu
 
 ## Completed / Unresolved / Next
 
-**Completed:** Task 1 (understanding), Task 2 (risks, assumptions, decisions), Task 3 (differentiation, MVP boundary draft).
+**Completed:** product understanding, risks and decisions, differentiation and a draft MVP boundary.
 
 **Unresolved:** D1–D10 above; chiefly D1, D2, D6, D7 and the persona question.
 
-**Next:** Task 4 — competitor research using current sources, kept separate as Verified Fact vs Hypothesis. I'll compare onboarding, privacy explanations, conversation behaviour, and safety handling from official sites, policies and store listings, and won't claim anything I couldn't open.
+**Next:** competitor research using current sources, kept separate as Verified Fact vs Hypothesis. I'll compare onboarding, privacy explanations, conversation behaviour, and safety handling from official sites, policies and store listings, and won't claim anything I couldn't open.

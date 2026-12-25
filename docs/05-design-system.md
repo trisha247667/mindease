@@ -1,4 +1,4 @@
-# MindEase — Visual Identity & Design System (Task 7) — DRAFT v0.1
+# MindEase — Visual Identity & Design System — DRAFT v0.1
 
 Contrast ratios below were computed with a script (WCAG 2.x relative-luminance formula). Not yet tested with real users or assistive technology. Fonts and component choices are proposals, pending your approval.
 
@@ -94,7 +94,7 @@ Semantic HTML, keyboard-only use, focus order, labelled controls, `aria-live` fo
 Logo and wordmark · font-licence check (Fraunces and Inter are open-licensed; confirm at install) · whether to add dark mode after MVP.
 
 ## Next
-Task 8: wireframe each screen with its states and interactions. I'll build it as a clickable HTML prototype so you can see it.
+Next: wireframe each screen with its states and interactions. I'll build it as a clickable HTML prototype so you can see it.
 
 ---
 ## Addendum v2 (2026-12-25): "cuter, wholesome" direction — requested by the developer after reviewing v1
