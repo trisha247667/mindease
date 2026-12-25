@@ -95,3 +95,19 @@ Logo and wordmark · font-licence check (Fraunces and Inter are open-licensed; c
 
 ## Next
 Task 8: wireframe each screen with its states and interactions. I'll build it as a clickable HTML prototype so you can see it.
+
+---
+## Addendum v2 (2026-12-25): "cuter, wholesome" direction — requested by the developer after reviewing v1
+v1 (warm minimalism with serif headings) was judged "too basic". This changes the earlier brief, which said to avoid cartoonish or childish visuals. Decision: **cute but not childish.**
+
+Changes in the prototype:
+- **Mascot:** a small lavender cloud with a sprout, used on welcome, onboarding, home, empty chat and as a tiny AI marker. It is a symbol, not a person: no name that implies a human, no claims of feelings, and the "AI" label stays on every AI message.
+- **Type:** rounded sans (Nunito; system rounded fallback) for headings and body, replacing Fraunces/Inter. Open-licensed; self-host in the real build.
+- **Shape and colour:** cream background (#FFF8F0), plum-charcoal text (#3A3140), dark sage primary (#4B7560), peach, lavender, butter and soft-sage tiles; 22px radii; soft shadows; pill buttons with a tactile press effect; gentle bobbing mascot (disabled under reduced motion).
+- **Emoji** on navigation, modes and check-in chips. Open question: emoji render differently per device; the real build may replace them with a consistent icon set.
+
+Computed contrast (script, WCAG formula): ink on bg 11.77; ink-2 on bg 5.51; white on primary 5.23; primary on bg 4.97; peach-ink on peach 5.47; lav-ink on lav 7.24; sage-ink on soft-sage 6.61; butter-ink on butter 6.56; error on error-bg 5.70; focus on bg 5.38. All at or above 4.5.
+
+Risks of the cute direction (to monitor, not assume away):
+- A character can encourage attachment. Guard: no first-person claims of feelings or personal history, no "I missed you", no guilt messaging, no streaks.
+- Cute styling can feel dismissive during serious disclosures. Guard: the Safety Support screen uses calm, plain styling without the mascot or playful motion (to be implemented and reviewed).

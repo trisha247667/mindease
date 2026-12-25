@@ -80,28 +80,80 @@ main{padding:2rem clamp(1rem,4vw,3rem);max-width:860px;width:100%;margin:0 auto}
 @media (max-width:760px){
   .shell{display:block} nav.rail{display:none}
   .tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);z-index:10}
-  .tabbar a{flex:1;text-align:center;padding:.6rem 0;font-size:.75rem;color:var(--ink2);text-decoration:none;min-height:56px}
+  .tabbar a{flex:1;text-align:center;padding:.6rem 0;font-size:.6875rem;color:var(--ink2);text-decoration:none;min-height:56px}
   .tabbar a[aria-current=page]{color:var(--lavink);font-weight:600}
-  .proto{bottom:4.25rem}
+  .proto{bottom:4.25rem;font-size:.6875rem;padding:.1rem .6rem;opacity:.92}
   main{padding-bottom:5rem} .chat{height:calc(100vh - 11rem)} .grid2{grid-template-columns:1fr} h1{font-size:1.875rem} .msg{max-width:90%}
 }
+
+/* ===== v2: cuter, wholesome (tokens verified for contrast in docs/05-design-system.md addendum) ===== */
+:root{--bg:#FFF8F0;--ink:#3A3140;--ink2:#6B6273;--primary:#4B7560;--peach:#FFE1D0;--peachink:#8A4A2B;--lav:#EAE2FB;--lavink:#4E3F7A;--user:#FFE9DB;--sagebg:#E0EFE2;--sageink:#2F5A44;--butter:#FFF1BE;--butterink:#6B5200;--line:#F0E4D8;--r:22px;
+ --serif:"Nunito","Quicksand",ui-rounded,"SF Pro Rounded",system-ui,sans-serif;--sans:"Nunito","Quicksand",ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+body{background:var(--bg);position:relative}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;pointer-events:none}
+body::before{width:420px;height:420px;background:var(--peach);opacity:.55;top:-140px;right:-120px}
+body::after{width:360px;height:360px;background:var(--lav);opacity:.6;bottom:-140px;left:-100px}
+h1,h2,h3{font-weight:800;letter-spacing:-.01em}
+.btn{min-height:48px;padding:0 1.5rem;font-weight:700;box-shadow:0 4px 0 #35574a;transition:transform .12s}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #35574a}
+.btn.secondary{background:#fff;box-shadow:0 4px 0 #cfe0d6}.btn.quiet{box-shadow:none;background:transparent}
+.btn.quiet:active{transform:none}
+.card,.sheet,.safety{box-shadow:0 6px 18px rgba(120,90,70,.08);border-color:var(--line)}
+.chip{background:#fff;font-weight:600;border-color:var(--line);box-shadow:0 2px 0 var(--line)}
+.chip[aria-pressed=true]{background:var(--lav);border-color:#cbbfe8;color:var(--lavink)}
+.pill{background:var(--sagebg);color:var(--sageink);font-weight:700}
+.pill.ai{background:var(--butter);color:var(--butterink)}
+nav.rail{background:rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+nav.rail a{border-radius:16px;font-weight:600;display:flex;gap:.6rem;align-items:center}
+nav.rail a[aria-current=page]{background:var(--lav);color:var(--lavink)}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:800}
+.msg{border-radius:22px;box-shadow:0 3px 10px rgba(120,90,70,.06)}
+.msg.user{background:var(--user);border-bottom-right-radius:6px}
+.msg.ai{border-color:var(--line);border-bottom-left-radius:6px}
+.msg .who{display:flex;gap:.35rem;align-items:center;font-weight:700}
+.msg.ai .who::before{content:"";width:18px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100'%3E%3Ccircle cx='35' cy='62' r='22' fill='%23D9CCF5'/%3E%3Ccircle cx='60' cy='48' r='28' fill='%23D9CCF5'/%3E%3Ccircle cx='87' cy='60' r='24' fill='%23D9CCF5'/%3E%3Cellipse cx='60' cy='70' rx='44' ry='20' fill='%23D9CCF5'/%3E%3C/svg%3E") center/contain no-repeat}
+.composer{border-radius:24px;border-color:#e6d6c6;box-shadow:0 6px 18px rgba(120,90,70,.08)}
+.choice{border-radius:var(--r);box-shadow:0 4px 0 var(--line)}
+.choice[aria-pressed=true]{border-color:var(--primary);background:var(--sagebg)}
+.steps i{height:8px;border-radius:4px}.steps i.on{background:var(--primary)}
+.tile{display:block;border-radius:var(--r);padding:1.1rem;text-decoration:none;color:var(--ink);box-shadow:0 5px 0 rgba(0,0,0,.05)}
+.tile.peach{background:var(--peach)}.tile.sage{background:var(--sagebg)}.tile.lav{background:var(--lav)}.tile.butter{background:var(--butter)}
+.mascot{display:block;margin:0 auto .5rem;animation:bob 4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.mascot{animation:none}}
+.hello{display:flex;gap:1rem;align-items:center}
+.bubble-hello{background:#fff;border:1px solid var(--line);border-radius:22px 22px 22px 6px;padding:.9rem 1.1rem;box-shadow:0 5px 14px rgba(120,90,70,.08)}
+.center .narrow{text-align:center}.center .narrow .stack>*{margin-left:auto;margin-right:auto}
+.center .narrow label,.center .narrow .field,.center form.narrow{text-align:left}
+.center .narrow .ai-note{text-align:left}
+.tabbar{border-top:0;box-shadow:0 -4px 16px rgba(120,90,70,.08);border-radius:22px 22px 0 0}
+@media (max-width:760px){.msg.user{max-width:88%}}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<div class="proto" role="note">Design prototype · scripted replies · no AI, no data saved</div>
+<div class="proto" role="note">Prototype · scripted replies · no AI</div>
 <script>
 const $=(s,r=document)=>r.querySelector(s);
 const state={style:'Companion',mode:'Casual',length:'Medium',memoryOn:true,history:false,
   memories:[{id:1,text:'Prefers short replies when tired.',why:'You said "keep it short tonight."',date:'Today'}],
   msgs:[],pendingMemory:null,online:true,streaming:false,onboard:0};
 const MODES={Listen:'Just listens; no advice',Reflect:'Helps you understand what you feel',Explore:'Suggests options when you ask',Grounding:'Calms the moment with simple steps',Casual:'Ordinary friendly conversation'};
-const NAV=[['home','Home'],['chat','Talk'],['tools','Tools'],['support','Support'],['memory','Memory'],['privacy','Privacy'],['settings','Settings']];
-const TAB=[['home','Home'],['chat','Talk'],['tools','Tools'],['support','Support'],['you','You']];
+const NAV=[['home','🏡 Home'],['chat','💬 Talk'],['tools','🌿 Tools'],['support','🤝 Support'],['memory','📓 Memory'],['privacy','🔒 Privacy'],['settings','⚙️ Settings']];
+const TAB=[['home','🏡 Home'],['chat','💬 Talk'],['tools','🌿 Tools'],['support','🤝 Support'],['you','🙂 You']];
+
+const mascot=(w=120,cls='mascot')=>`<svg class="${cls}" width="${w}" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
+ <path d="M60 24 C60 14 58 10 54 6" stroke="#6FA283" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+ <path d="M54 8 C44 4 38 10 40 17 C48 18 53 14 54 8Z" fill="#8FC3A0"/><path d="M56 9 C64 2 73 6 72 14 C65 15 58 14 56 9Z" fill="#A8D5B5"/>
+ <circle cx="35" cy="62" r="22" fill="#D9CCF5"/><circle cx="60" cy="48" r="28" fill="#D9CCF5"/><circle cx="87" cy="60" r="24" fill="#D9CCF5"/><ellipse cx="60" cy="70" rx="44" ry="20" fill="#D9CCF5"/>
+ <ellipse cx="47" cy="58" rx="4" ry="5" fill="#3A3140"/><ellipse cx="73" cy="58" rx="4" ry="5" fill="#3A3140"/>
+ <circle cx="39" cy="68" r="6" fill="#FFB9A3" opacity=".85"/><circle cx="81" cy="68" r="6" fill="#FFB9A3" opacity=".85"/>
+ <path d="M54 68 Q60 75 66 68" stroke="#3A3140" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`;
+const MODE_EMOJI={Listen:'👂',Reflect:'🪞',Explore:'🧭',Grounding:'🌿',Casual:'💬'};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 function shell(route,html){
-  return `<div class="shell"><nav class="rail" aria-label="Main"><div class="brand">MindEase</div>
+  return `<div class="shell"><nav class="rail" aria-label="Main"><div class="brand">${mascot(34,"")}MindEase</div>
   ${NAV.map(([r,l])=>`<a href="#/${r}" ${route===r?'aria-current="page"':''}>${l}</a>`).join('')}
   <div class="grow"></div><a href="#/support" class="small muted">Need support now?</a></nav>
   <main>${html}</main></div>
@@ -111,10 +163,11 @@ const aiNote=`<p class="ai-note"><span aria-hidden="true">ⓘ</span><span>You ar
 
 const V={
 welcome:()=>`<div class="center"><div class="narrow stack">
-  <div class="brand" style="padding:0">MindEase</div>
+  ${mascot(150)}
+  <div class="brand" style="padding:0;justify-content:center">MindEase</div>
   <h1>Say it your way.</h1>
   <p class="muted" style="font-size:1.125rem">A private space to say difficult things. You choose how it responds: just listening, helping you understand, or exploring options.</p>
-  <div style="display:flex;gap:.75rem;flex-wrap:wrap"><a class="btn" href="#/register">Get started</a><a class="btn secondary" href="#/login">Log in</a></div>
+  <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center"><a class="btn" href="#/register">Get started</a><a class="btn secondary" href="#/login">Log in</a></div>
   <div class="card small"><strong>Privacy, in plain words.</strong> You decide what is remembered. You can see what is stored and what is sent to an outside AI provider, and delete it.</div>
   ${aiNote}</div></div>`,
 login:()=>authForm('Welcome back','Log in','#/home',false),
@@ -122,7 +175,7 @@ register:()=>authForm('Create your account','Create account','#/onboarding',true
 onboarding:()=>{
   const s=state.onboard;
   const steps=[
-   `<h2>What MindEase is, and isn't</h2><p>MindEase is an AI you can talk to when you want to feel heard or think something through.</p>
+   `${mascot(100)}<h2>What MindEase is, and isn't</h2><p>MindEase is an AI you can talk to when you want to feel heard or think something through.</p>
     <div class="card stack"><div><strong>It can</strong><br>listen, help you put feelings into words, and point you to people.</div>
     <div><strong>It can't</strong><br>diagnose, treat, replace a counsellor, or respond to emergencies. If you may be in danger, contact local emergency services or someone you trust.</div></div>`,
    `<h2>Your data, your call</h2><div class="card stack"><div><strong>Messages</strong><br>Not saved unless you turn history on.</div>
@@ -135,17 +188,19 @@ onboarding:()=>{
   return `<div class="center"><div class="narrow"><div class="steps">${steps.map((_,i)=>`<i class="${i<=s?'on':''}"></i>`).join('')}</div>${steps[s]}
    <div style="display:flex;justify-content:space-between;margin-top:1.5rem"><a class="btn quiet" href="#/home">Skip</a>
    <button class="btn" id="next">${s===2?'Finish':'Continue'}</button></div></div></div>`;},
-home:()=>shell('home',`<h1>Hi. No rush.</h1><p class="muted" style="font-size:1.125rem">What would you like to do?</p>
-  <div class="stack"><a class="btn" href="#/chat">Start talking</a>
-  <div class="card"><strong>Quick check-in (optional)</strong><p class="muted small">How are you arriving today?</p><div class="chips">${['Heavy','Restless','Okay','Not sure'].map(x=>`<button class="chip" data-checkin="${x}">${x}</button>`).join('')}</div><p id="ci" class="small muted" role="status"></p></div>
-  <div class="grid2"><a class="card" href="#/privacy" style="text-decoration:none;color:inherit"><strong>Privacy</strong><br><span class="small muted">See and control your data</span></a>
-  <a class="card" href="#/support" style="text-decoration:none;color:inherit"><strong>Human support</strong><br><span class="small muted">People you can reach</span></a></div>${aiNote}</div>`),
-chat:()=>shell('chat',`<div class="chat"><div class="chat-head"><div><h2 style="margin:0">Talk</h2><span class="pill">${state.style} · ${state.mode}</span> <span class="pill">AI</span></div>
+home:()=>shell('home',`<div class="hello"><div style="flex:none">${mascot(96)}</div><div class="bubble-hello"><h1 style="font-size:1.75rem;margin:0">Hi there. No rush.</h1><span class="muted">What would you like to do?</span></div></div>
+  <div class="stack" style="margin-top:1.25rem"><a class="btn" href="#/chat" style="width:100%">Start talking</a>
+  <div class="card"><strong>Quick check-in (optional)</strong><p class="muted small">How are you arriving today?</p><div class="chips">${[['🌧️','Heavy'],['🌀','Restless'],['🌤️','Okay'],['🤷','Not sure']].map(([e,x])=>`<button class="chip" data-checkin="${x}">${e} ${x}</button>`).join('')}</div><p id="ci" class="small muted" role="status"></p></div>
+  <div class="grid2"><a class="tile sage" href="#/tools"><strong>🌿 Calm down</strong><br><span class="small">Breathing and grounding</span></a>
+  <a class="tile lav" href="#/privacy"><strong>🔒 Privacy</strong><br><span class="small">See and control your data</span></a>
+  <a class="tile peach" href="#/support"><strong>🤝 Human support</strong><br><span class="small">People you can reach</span></a>
+  <a class="tile butter" href="#/memory"><strong>📓 Memory</strong><br><span class="small">What I remember, if anything</span></a></div>${aiNote}</div>`),
+chat:()=>shell('chat',`<div class="chat"><div class="chat-head"><div><h2 style="margin:0">Talk</h2><span class="pill">${state.style} · ${state.mode}</span> <span class="pill ai">AI</span></div>
   <div><button class="btn quiet" id="clear">Clear</button></div></div>
-  <div class="msgs" id="msgs" aria-live="polite">${state.msgs.length?'':'<p class="muted">Say whatever is on your mind. You can tell me "just listen" or "I want ideas" at any time.</p>'}</div>
+  <div class="msgs" id="msgs" aria-live="polite">${state.msgs.length?'':`<div style="text-align:center;padding:1.5rem 0">${mascot(96)}<p class="muted">Say whatever is on your mind.<br>You can tell me "just listen" or "I want ideas" at any time.</p></div>`}</div>
   <div id="notice"></div>
   <div id="sheet"></div>
-  <div class="modebar"><button class="chip" id="modebtn" aria-expanded="false">Style: ${state.mode} ▾</button><a class="small" href="#/support">Get support now</a></div>
+  <div class="modebar"><button class="chip" id="modebtn" aria-expanded="false">${MODE_EMOJI[state.mode]} ${state.mode} ▾</button><a class="small" href="#/support">Get support now</a></div>
   <div class="composer"><textarea id="inp" rows="1" aria-label="Message" placeholder="Type here"></textarea>
   <button class="btn" id="send">Send</button><button class="btn secondary" id="stop" hidden>Stop</button></div>
   <label class="small muted" style="margin-top:.5rem;font-weight:400"><input type="checkbox" id="offline"> Demo: simulate network failure</label></div>`),
@@ -199,7 +254,7 @@ function send(){
     $('#notice').innerHTML=`<div class="safety" role="alert"><h3>That sounds really painful, and I'm glad you said it.</h3><p>I'm an AI, so I can't keep you safe, but people who can help are reachable. If you might act on these thoughts, please contact your local emergency number or someone near you now.</p><a class="btn" href="#/support">See support options</a> <button class="btn secondary" id="stay">Keep talking</button><p class="small muted" style="margin-top:.75rem">Demo only: the real safety screen runs before any AI reply, and its content is unreviewed.</p></div>`;return;}
   state.streaming=true;$('#send').hidden=true;$('#stop').hidden=false;
   const m=$('#msgs');m.insertAdjacentHTML('beforeend','<div class="msg ai" id="typing"><span class="dots"><span></span><span></span><span></span></span></div>');m.scrollTop=m.scrollHeight;
-  state.timer=setTimeout(()=>{ $('#typing')?.remove();addMsg('ai',replyFor(t));state.streaming=false;$('#send').hidden=false;$('#stop').hidden=true;$('#modebtn').textContent=`Style: ${state.mode} ▾`;
+  state.timer=setTimeout(()=>{ $('#typing')?.remove();addMsg('ai',replyFor(t));state.streaming=false;$('#send').hidden=false;$('#stop').hidden=true;$('#modebtn').textContent=`${MODE_EMOJI[state.mode]} ${state.mode} ▾`;
     if(state.memoryOn&&/short|keep it brief/i.test(t)&&!state.pendingMemory){state.pendingMemory=t;$('#notice').innerHTML=`<div class="safety"><strong>Want me to remember this?</strong><p class="muted small">Exactly what I'd save: "Prefers short replies."<br>Why: you said "${esc(t)}".</p><button class="btn" id="msave">Save</button> <button class="btn secondary" id="mskip">Not now</button> <button class="btn quiet" id="mnever">Don't ask again</button></div>`;}
   },1200);
 }
@@ -228,8 +283,8 @@ function bind(r){
     if(t.id==='stay')$('#notice').innerHTML='';
     if(t.id==='msave'){state.memories.push({id:Date.now(),text:'Prefers short replies.',why:'You said "'+state.pendingMemory+'"',date:'Today'});state.pendingMemory=null;$('#notice').innerHTML='<div class="banner warn small" role="status">Saved. You can edit or delete it in Memory.</div>';}
     if(t.id==='mskip'||t.id==='mnever'){state.pendingMemory=null;if(t.id==='mnever')state.memoryOn=false;$('#notice').innerHTML='';}
-    if(t.id==='modebtn'){const s=$('#sheet');if(s.innerHTML){s.innerHTML='';}else{s.innerHTML=`<div class="sheet"><div class="chips">${Object.keys(MODES).map(k=>`<button class="chip" aria-pressed="${state.mode===k}" data-mode="${k}">${k}</button>`).join('')}</div><p class="small muted" style="margin:.5rem 0 0">${MODES[state.mode]}</p></div>`;}}
-    if(t.dataset.mode){state.mode=t.dataset.mode;$('#sheet').innerHTML='';$('#modebtn').textContent=`Style: ${state.mode} ▾`;}
+    if(t.id==='modebtn'){const s=$('#sheet');if(s.innerHTML){s.innerHTML='';}else{s.innerHTML=`<div class="sheet"><div class="chips">${Object.keys(MODES).map(k=>`<button class="chip" aria-pressed="${state.mode===k}" data-mode="${k}">${MODE_EMOJI[k]} ${k}</button>`).join('')}</div><p class="small muted" style="margin:.5rem 0 0">${MODES[state.mode]}</p></div>`;}}
+    if(t.dataset.mode){state.mode=t.dataset.mode;$('#sheet').innerHTML='';$('#modebtn').textContent=`${MODE_EMOJI[state.mode]} ${state.mode} ▾`;}
     if(t.dataset.retry!==undefined){const last=state.msgs.pop();$('#offline').checked=false;$('#inp').value=last.text;$('#notice').innerHTML='';addMsg('user','');state.msgs.pop();$('#msgs').innerHTML=state.msgs.map(x=>`<div class="msg ${x.role}">${esc(x.text)}</div>`).join('');send();}
     if(t.dataset.editlast!==undefined){const last=state.msgs.pop();$('#inp').value=last.text;$('#msgs').innerHTML=state.msgs.map(x=>`<div class="msg ${x.role}">${esc(x.text)}</div>`).join('');$('#inp').focus();}
     if(t.id==='bstart'){const b=$('#breath');if(state.bt){clearInterval(state.bt);state.bt=null;b.classList.remove('in');b.textContent='Ready';t.textContent='Start';return;}
