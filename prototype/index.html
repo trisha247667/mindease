@@ -215,7 +215,8 @@ onboarding:()=>{
  `<h2>Your data, your call</h2><div class="stack">
   <div class="row" style="border:0;padding:.25rem 0"><div class="l"><span class="iconbox ib-lav">${ic('eye')}</span><span><strong>Messages</strong><br><span class="muted small">Not saved unless you turn history on.</span></span></div></div>
   <div class="row" style="border:0;padding:.25rem 0"><div class="l"><span class="iconbox ib-butter">${ic('book')}</span><span><strong>Memory</strong><br><span class="muted small">Nothing is remembered without asking you first, showing exactly what, and letting you edit or delete it.</span></span></div></div>
-  <div class="row" style="border:0;padding:.25rem 0"><div class="l"><span class="iconbox ib-peach">${ic('send')}</span><span><strong>Outside AI provider</strong><br><span class="muted small">Your messages are sent to an AI provider to write replies. Privacy shows exactly what.</span></span></div></div></div>`,
+  <div class="row" style="border:0;padding:.25rem 0"><div class="l"><span class="iconbox ib-peach">${ic('send')}</span><span><strong>Outside AI provider</strong><br><span class="muted small">Your messages are sent to an AI provider to write replies. Privacy shows exactly what.</span></span></div></div></div>
+  <h3 style="margin-top:1.25rem">Save my conversations?</h3><p class="muted small">Your choice. You can change it anytime in Privacy.</p><div class="chips">${[['false','Not now'],['true','Yes, keep them for 30 days']].map(([v,l])=>`<button class="chip" aria-pressed="${state.history===(v==='true')}" data-hist="${v}">${l}</button>`).join('')}</div>`,
  `<h2>How should I be with you?</h2><p class="muted">You can change this anytime.</p><div class="stack">
   ${[['Companion','heart','Casual, warm, mostly listening.'],['Guide','compass','Helps you reflect and think through options.']].map(([x,i,d])=>`<button class="choice" aria-pressed="${state.style===x}" data-style="${x}"><span class="iconbox ib-lav">${ic(i)}</span><span><strong>${x}</strong><br><span class="small muted">${d}</span></span></button>`).join('')}</div>
   <h3 style="margin-top:1.25rem">Reply length</h3><div class="chips">${['Short','Medium','Longer'].map(x=>`<button class="chip" aria-pressed="${state.length===x}" data-len="${x}">${x}</button>`).join('')}</div>`];
@@ -305,6 +306,7 @@ function bind(r){
   const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
   if(d.style){state.style=d.style;state.mode=d.style==='Companion'?'Casual':'Reflect';route();}
   if(d.len){state.length=d.len;route();}
+  if(d.hist!==undefined){state.history=d.hist==='true';route();}
   if(d.checkin)$('#ci').textContent='Thanks for telling me. Nothing is saved.';
   if(d.fb)$('#fbok').textContent='Thanks. That helps. No pressure to rate anything.';
   if(d.startmode){state.mode=d.startmode;location.hash='#/chat';}

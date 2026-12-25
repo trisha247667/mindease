@@ -32,7 +32,10 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 ## Constraints
 - Dev machine: 2017 MacBook Air, 8 GB RAM (confirmed by user), no GPU, macOS 12.7.6. No local LLM; hosted LLM behind a provider abstraction; build and test in the cloud session, repo on GitHub (trisha247667/mindease).
 
-## Decisions awaiting approval (architecture and database)
+## Architecture decisions (answered by developer)
+Approved: app-level encryption of text fields (D8); conversation lives only in the browser tab when history is off (D11); first-run storage-consent question, default No (D15). Sessions: cookie sessions kept (D4a, not objected). Reset email: free email-sending service chosen, provider and its privacy review still to do (D4b).
+
+## Still awaiting approval
 D4a cookie sessions · D4b reset-email method · D8 app-level encryption · D11 history-off storage · D12 no emotion-score storage · D13 safety-event retention · D14 deletion grace period
 
 ## Open decisions

@@ -136,3 +136,5 @@ The developer confirmed a final mascot: cloud-headed sprout character with purpl
 - Settings/Privacy/Memory: toggle switches (`role="switch"`), icon-led rows.
 - Mascot cut out to a transparent background (flood fill from the edges; checked on dark and peach backgrounds).
 - Not yet done: dark mode, real icons set via a package in the React build, screen-reader testing, real-device testing.
+
+- Onboarding now asks "Save my conversations?" (Not now / Yes, keep them for 30 days). Default is Not now.

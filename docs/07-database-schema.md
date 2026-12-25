@@ -100,9 +100,9 @@ AES-256-GCM, per-field random nonce, a versioned key id stored alongside ciphert
 ## 7. Open decisions
 | ID | Decision | Recommendation |
 |---|---|---|
-| D8 | Application-level encryption | Yes |
+| D8 | Application-level encryption | **Approved** |
 | D9 | Default retention 30 days when history is on | Yes |
-| D11 | When history is off, hold conversation only in the browser/session memory | Yes: minimises stored data |
+| D11 | When history is off, hold conversation only in the browser tab | **Approved** |
 | D12 | Store emotion-signal scores? | No |
 | D13 | Safety events retention (90 days) | Agree with a clinical reviewer later |
 | D14 | Account deletion grace period (7 days) | Yes |

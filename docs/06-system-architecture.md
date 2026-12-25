@@ -111,11 +111,13 @@ Docker Compose: `backend`, `frontend` (static build), `postgres`. Hosting not ch
 - Latency from running classifiers plus an LLM. Mitigation: classical models run in milliseconds; measure before optimising.
 - Cost spikes. Mitigation: per-user rate limit, max tokens, small model for summaries.
 
-## 12. Decisions needing approval
+## 12. Decisions
 | ID | Decision | My recommendation |
 |---|---|---|
 | D3 | LLM provider | Compare 3 providers on privacy terms next, then you choose |
-| D4a | Cookie sessions instead of JWT | Yes |
-| D4b | Password reset email method for the prototype | Console-logged emails, real sender later |
-| D8 | Application-level encryption of text fields | Yes |
+| D4a | Cookie sessions instead of JWT | **Kept as proposed** (developer did not object; asked instead for an explicit storage-consent question, see D15) |
+| D4b | Password reset email | **Developer chose a free email-sending service.** A third party will receive users' email addresses and the reset link. Provider not chosen yet: compare data handling (retention, location, logging of content, subprocessors) first. Emails used only for account and reset messages, never marketing. Must be listed on the Privacy page. Until a provider is approved, development uses console-logged links |
+| D8 | Application-level encryption of text fields | **Approved** |
 | D5 | Hosting | Defer |
+| D11 | Where a conversation lives when history is off | **Approved:** only in the browser tab; nothing stored on the server. The UI must say reloading loses it |
+| D15 | First-run storage consent | **Added at developer's request:** onboarding asks "Save my conversations?" with Not now as the default; the answer is stored as a consent record (`history`) and can be changed in Privacy |
