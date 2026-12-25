@@ -11,7 +11,8 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 | 2026-12-25 | Task 5: PRD and MVP | DRAFT | docs/03-prd.md. 18 MVP features with acceptance criteria |
 | 2026-12-25 | Task 6: information architecture and journeys | DRAFT | docs/04-information-architecture.md |
 | 2026-12-25 | Task 7: visual identity and design system | DRAFT | docs/05-design-system.md; contrast ratios computed by script; light sage fails text contrast so dark sage used |
-| — | Task 8: screen designs / clickable prototype | NEXT | |
+| 2026-12-25 | Task 8: clickable prototype | DRAFT | prototype/index.html; browser-tested flows pass in headless Chromium (desktop+mobile); two layout bugs found by screenshot and fixed; accessibility not yet tested with assistive tech |
+| — | Task 9: architecture and database design | NEXT | |
 
 ## Decisions made
 - User #1: the developer (hypothesis-persona, to be validated with others)
