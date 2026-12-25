@@ -16,6 +16,9 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 - Without a clinical reviewer: private prototype only; safety content marked unreviewed
 - Metrics: preference adherence, unwanted-advice rate, safety recall, latency/cost; no engagement metrics
 
+## Constraints
+- Dev machine: 2017 MacBook Air, 8 GB RAM (confirmed by user), no GPU, macOS 12.7.6. No local LLM; hosted LLM behind a provider abstraction; build and test in the cloud session, repo on GitHub (trisha247667/mindease).
+
 ## Open decisions
 D3 LLM provider · D5 hosting · D7 ethics route · D8 message encryption · D9 retention default
 
