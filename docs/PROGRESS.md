@@ -8,7 +8,8 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 | 2026-12-25 | Task 2: risks & decisions | DRAFT | D1, D2, D4, D10 approved by user; D6 clinical reviewer: none available |
 | 2026-12-25 | Task 3: differentiation | DRAFT | Ablation plan B0–B3 |
 | 2026-12-25 | Task 4: competitor research | DRAFT, THIN EVIDENCE | docs/02-competitor-analysis.md. Network blocked direct fetches; Kindred/Allie unverified |
-| — | Task 5: PRD and MVP | NEXT | |
+| 2026-12-25 | Task 5: PRD and MVP | DRAFT | docs/03-prd.md. 18 MVP features with acceptance criteria |
+| — | Task 6: information architecture and journeys | NEXT | |
 
 ## Decisions made
 - User #1: the developer (hypothesis-persona, to be validated with others)
