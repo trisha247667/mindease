@@ -14,7 +14,7 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 | 2026-12-25 | Task 8: clickable prototype | DRAFT | prototype/index.html; browser-tested flows pass in headless Chromium (desktop+mobile); two layout bugs found by screenshot and fixed; accessibility not yet tested with assistive tech |
 | 2026-12-25 | Task 8 revision: prototype v4 (richer UI, final mascot, icon set) | DRAFT | 3 test scripts pass in headless Chromium; no console errors; accessibility not tested with assistive tech |
 | 2026-12-25 | Task 9: architecture and database design | DRAFT | docs/06-system-architecture.md, docs/07-database-schema.md; nothing built; Postgres-in-cloud-session not yet verified |
-| 2026-12-25 | Task 10: implementation roadmap | DRAFT | docs/08-roadmap.md; 22 milestones, 35 weeks summed, about 42-45 weeks with buffer; supersedes the earlier 5-7 month estimate |
+| 2026-12-25 | Task 10: implementation roadmap | DRAFT | docs/08-roadmap.md; 22 milestones with checks; no time estimates (removed at developer's request); includes part-by-part prototype method |
 | — | Phase 2 (code) | WAITING FOR APPROVAL | Needs approval of Task 9 decisions (G2) |
 
 ## Decisions made
