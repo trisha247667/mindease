@@ -1,0 +1,23 @@
+# MindEase — Development Progress Log
+
+Rules: an entry is marked DONE only when verified. Nothing is claimed that has not been checked.
+
+| Date (UTC) | Task / Phase | Status | Notes |
+|---|---|---|---|
+| 2026-12-25 | Task 1: product understanding | DRAFT | docs/01-product-strategy.md |
+| 2026-12-25 | Task 2: risks & decisions | DRAFT | D1, D2, D4, D10 approved by user; D6 clinical reviewer: none available |
+| 2026-12-25 | Task 3: differentiation | DRAFT | Ablation plan B0–B3 |
+| 2026-12-25 | Task 4: competitor research | DRAFT, THIN EVIDENCE | docs/02-competitor-analysis.md. Network blocked direct fetches; Kindred/Allie unverified |
+| — | Task 5: PRD and MVP | NEXT | |
+
+## Decisions made
+- User #1: the developer (hypothesis-persona, to be validated with others)
+- No voice in MVP; English first, Hinglish in eval set; email+password auth; shadcn/ui
+- Without a clinical reviewer: private prototype only; safety content marked unreviewed
+- Metrics: preference adherence, unwanted-advice rate, safety recall, latency/cost; no engagement metrics
+
+## Open decisions
+D3 LLM provider · D5 hosting · D7 ethics route · D8 message encryption · D9 retention default
+
+## Code written so far
+None.
