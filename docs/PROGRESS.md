@@ -17,6 +17,12 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 - Without a clinical reviewer: private prototype only; safety content marked unreviewed
 - Metrics: preference adherence, unwanted-advice rate, safety recall, latency/cost; no engagement metrics
 
+## User answers (2026-12-25)
+- Motivation: personal need for ongoing guidance with emotional decision-making; therapy is expensive and not a complete answer.
+- Experience: two styles, Companion (friend) or Guide (emotional guide), chosen by the user, changeable anytime.
+- Safety sensitivity: balanced, tiered (see PRD section 10). Thresholds to be set by measurement and reviewer.
+- Availability: 8-9 hours/week (estimate now about 5-7 months part-time).
+
 ## Constraints
 - Dev machine: 2017 MacBook Air, 8 GB RAM (confirmed by user), no GPU, macOS 12.7.6. No local LLM; hosted LLM behind a provider abstraction; build and test in the cloud session, repo on GitHub (trisha247667/mindease).
 

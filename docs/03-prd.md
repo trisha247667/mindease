@@ -74,3 +74,9 @@ No target is promised before a baseline exists.
 
 ## 9. Open items
 D6 clinical reviewer (none yet) · D7 ethics route · D3 provider comparison · license choice (MIT proposed) · persona validation.
+
+## 10. Additions from user answers (proposed, awaiting approval)
+- **Two conversation styles** chosen in onboarding and changeable anytime: *Companion* (Casual and Gentle Listener behaviour) and *Guide* (Reflect and Explore-solutions behaviour). One visual identity; styles change conversation behaviour, not the whole UI. Both always state they are AI.
+- **Candidate F19 "Think it through"** (not in MVP until approved): a structured reflection for decisions (what happened, what I feel, options, what matters to me, what I might try). It helps the user reason; it does not make the decision for them.
+- **Tiered safety** (balance): high-confidence risk goes to the full Safety Support screen; ambiguous signals get a gentle, non-alarming check-in ("that sounds heavy; do you want to talk about it or look at support options?"); ordinary venting is not interrupted. Thresholds are set by measuring false negatives and false positives, and by a clinical reviewer when available. Recall is never traded away for fewer interruptions.
+- **Dependency guard:** Guide style must not present itself as a substitute for professional care or for the user's own judgement.
