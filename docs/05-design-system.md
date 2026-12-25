@@ -123,3 +123,8 @@ Risks of the cute direction (to monitor, not assume away):
 
 ### Update: full illustration on the welcome screen (developer's decision)
 The developer asked for the complete mascot illustration, so the welcome screen now shows it including the speech bubble (Talk / Reflect / Heal / Grow). The word "Heal" remains a flagged item: it may be read as a treatment claim. Decision recorded as the developer's; revisit before any public release, and replace with "Calm" or "Understand" if the claim question is raised by a reviewer. Other screens keep the character-only crop for readability at small sizes.
+
+### Update: FINAL mascot (developer-supplied, replaces earlier artwork)
+The developer confirmed a final mascot: cloud-headed sprout character with purple headphones and hoodie, holding a glowing heart. This version has no worry cloud and no speech bubble, so the earlier "Heal" wording concern no longer applies. Assets: `prototype/assets/mascot.webp` (character) and `mascot-head.webp` (small avatar).
+- Provenance/licence still to be confirmed by the developer before public use.
+- The supplied lockup includes the tagline "You're not alone". The prototype uses only the character and a live-text wordmark; the tagline is not used because, from an AI, it can imply constant presence. The developer may override this.
