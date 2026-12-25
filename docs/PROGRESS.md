@@ -12,6 +12,7 @@ Rules: an entry is marked DONE only when verified. Nothing is claimed that has n
 | 2026-12-25 | Task 6: information architecture and journeys | DRAFT | docs/04-information-architecture.md |
 | 2026-12-25 | Task 7: visual identity and design system | DRAFT | docs/05-design-system.md; contrast ratios computed by script; light sage fails text contrast so dark sage used |
 | 2026-12-25 | Task 8: clickable prototype | DRAFT | prototype/index.html; browser-tested flows pass in headless Chromium (desktop+mobile); two layout bugs found by screenshot and fixed; accessibility not yet tested with assistive tech |
+| 2026-12-25 | Task 8 revision: prototype v4 (richer UI, final mascot, icon set) | DRAFT | 3 test scripts pass in headless Chromium; no console errors; accessibility not tested with assistive tech |
 | — | Task 9: architecture and database design | NEXT | |
 
 ## Decisions made

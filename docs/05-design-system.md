@@ -128,3 +128,11 @@ The developer asked for the complete mascot illustration, so the welcome screen 
 The developer confirmed a final mascot: cloud-headed sprout character with purple headphones and hoodie, holding a glowing heart. This version has no worry cloud and no speech bubble, so the earlier "Heal" wording concern no longer applies. Assets: `prototype/assets/mascot.webp` (character) and `mascot-head.webp` (small avatar).
 - Provenance/licence still to be confirmed by the developer before public use.
 - The supplied lockup includes the tagline "You're not alone". The prototype uses only the character and a live-text wordmark; the tagline is not used because, from an AI, it can imply constant presence. The developer may override this.
+
+## Addendum v4 (2026-12-25): richer visual layer (requested: "design looks basic")
+- Emoji replaced by one consistent stroke icon set (Lucide-style, ISC licence), inline SVG.
+- Welcome: two-column hero with the mascot on a soft stage and three trust points; home: greeting hero, five mode cards (tap to start a conversation in that mode), optional check-in.
+- Chat: mascot header, conversation starters ("Just listen", "Help me understand", ...), round send button, message entrance animation, calm (non-mascot) styling for the safety panel.
+- Settings/Privacy/Memory: toggle switches (`role="switch"`), icon-led rows.
+- Mascot cut out to a transparent background (flood fill from the edges; checked on dark and peach backgrounds).
+- Not yet done: dark mode, real icons set via a package in the React build, screen-reader testing, real-device testing.
